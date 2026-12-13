@@ -1,0 +1,707 @@
+{
+"adaptive-simulation": {
+"def": "adaptive-simulation.html#def-adaptive-simulation",
+"tpl": null,
+"tplTitle": null
+},
+"agent-mission-analysis-agent": {
+"def": "ai-agents.html#def-agent-mission-analysis-agent",
+"tpl": null,
+"tplTitle": null
+},
+"agent-mission-context-agent": {
+"def": "ai-agents.html#def-agent-mission-context-agent",
+"tpl": null,
+"tplTitle": null
+},
+"agent-capability-mapping-agent": {
+"def": "ai-agents.html#def-agent-capability-mapping-agent",
+"tpl": null,
+"tplTitle": null
+},
+"agent-data-integration-agent": {
+"def": "ai-agents.html#def-agent-data-integration-agent",
+"tpl": null,
+"tplTitle": null
+},
+"agent-entity-resolution-agent": {
+"def": "ai-agents.html#def-agent-entity-resolution-agent",
+"tpl": null,
+"tplTitle": null
+},
+"agent-contradiction-detection-agent": {
+"def": "ai-agents.html#def-agent-contradiction-detection-agent",
+"tpl": null,
+"tplTitle": null
+},
+"agent-evidence-extraction-agent": {
+"def": "ai-agents.html#def-agent-evidence-extraction-agent",
+"tpl": null,
+"tplTitle": null
+},
+"agent-knowledge-retrieval-graphrag-agent": {
+"def": "ai-agents.html#def-agent-knowledge-retrieval-graphrag-agent",
+"tpl": null,
+"tplTitle": null
+},
+"agent-organizational-memory-agent": {
+"def": "ai-agents.html#def-agent-organizational-memory-agent",
+"tpl": null,
+"tplTitle": null
+},
+"agent-proposer-planner-agent": {
+"def": "ai-agents.html#def-agent-proposer-planner-agent",
+"tpl": null,
+"tplTitle": null
+},
+"agent-ai-critical-challenger": {
+"def": "ai-agents.html#def-agent-ai-critical-challenger",
+"tpl": null,
+"tplTitle": null
+},
+"agent-red-team-agent": {
+"def": "ai-agents.html#def-agent-red-team-agent",
+"tpl": null,
+"tplTitle": null
+},
+"agent-assumption-challenger": {
+"def": "ai-agents.html#def-agent-assumption-challenger",
+"tpl": null,
+"tplTitle": null
+},
+"agent-evidence-judge": {
+"def": "ai-agents.html#def-agent-evidence-judge",
+"tpl": null,
+"tplTitle": null
+},
+"agent-arbitrator": {
+"def": "ai-agents.html#def-agent-arbitrator",
+"tpl": null,
+"tplTitle": null
+},
+"agent-scenario-generation-agent": {
+"def": "ai-agents.html#def-agent-scenario-generation-agent",
+"tpl": null,
+"tplTitle": null
+},
+"agent-debrief-text-analysis": {
+"def": "ai-agents.html#def-agent-debrief-text-analysis",
+"tpl": null,
+"tplTitle": null
+},
+"agent-corrective-action-recommendation-agent": {
+"def": "ai-agents.html#def-agent-corrective-action-recommendation-agent",
+"tpl": null,
+"tplTitle": null
+},
+"agent-alternative-generation-agent": {
+"def": "ai-agents.html#def-agent-alternative-generation-agent",
+"tpl": null,
+"tplTitle": null
+},
+"agent-resource-allocation-support-agent": {
+"def": "ai-agents.html#def-agent-resource-allocation-support-agent",
+"tpl": null,
+"tplTitle": null
+},
+"agent-decision-support-agent": {
+"def": "ai-agents.html#def-agent-decision-support-agent",
+"tpl": null,
+"tplTitle": null
+},
+"agent-coaching-agent": {
+"def": "ai-agents.html#def-agent-coaching-agent",
+"tpl": null,
+"tplTitle": null
+},
+"agent-action-tracking-agent": {
+"def": "ai-agents.html#def-agent-action-tracking-agent",
+"tpl": null,
+"tplTitle": null
+},
+"agent-verification-planning-agent": {
+"def": "ai-agents.html#def-agent-verification-planning-agent",
+"tpl": null,
+"tplTitle": null
+},
+"agent-aar-analysis-agent": {
+"def": "ai-agents.html#def-agent-aar-analysis-agent",
+"tpl": null,
+"tplTitle": null
+},
+"agent-lesson-extraction-agent": {
+"def": "ai-agents.html#def-agent-lesson-extraction-agent",
+"tpl": null,
+"tplTitle": null
+},
+"agent-knowledge-update-agent": {
+"def": "ai-agents.html#def-agent-knowledge-update-agent",
+"tpl": null,
+"tplTitle": null
+},
+"agent-question-generator": {
+"def": "ai-agents.html#def-agent-question-generator",
+"tpl": null,
+"tplTitle": null
+},
+"agent-orchestrator": {
+"def": "ai-agents.html#def-agent-orchestrator",
+"tpl": null,
+"tplTitle": null
+},
+"alternative-card": {
+"def": "alternative-card.html#def-alternative-card",
+"tpl": "alternative-card.html#h4",
+"tplTitle": "התבנית של כרטיס חלופה: התבניות שמהן הכרטיס נגזר"
+},
+"assumption-engine": {
+"def": "assumption-engine.html#def-assumption-engine",
+"tpl": null,
+"tplTitle": null
+},
+"creators": {
+"def": "creation.html#def-creators",
+"tpl": null,
+"tplTitle": null
+},
+"creation-order": {
+"def": "creation.html#def-creation-order",
+"tpl": null,
+"tplTitle": null
+},
+"state-record": {
+"def": "creation.html#def-state-record",
+"tpl": null,
+"tplTitle": null
+},
+"finding": {
+"def": "creation.html#def-finding",
+"tpl": null,
+"tplTitle": null
+},
+"verification": {
+"def": "creation.html#def-verification",
+"tpl": null,
+"tplTitle": null
+},
+"critical-challenger": {
+"def": "critical-challenger.html#def-critical-challenger",
+"tpl": null,
+"tplTitle": null
+},
+"layer": {
+"def": "index.html#def-layer",
+"tpl": null,
+"tplTitle": null
+},
+"cross-layer": {
+"def": "index.html#def-cross-layer",
+"tpl": null,
+"tplTitle": null
+},
+"component": {
+"def": "index.html#def-component",
+"tpl": null,
+"tplTitle": null
+},
+"engine": {
+"def": "index.html#def-engine",
+"tpl": null,
+"tplTitle": null
+},
+"ai-agent": {
+"def": "index.html#def-ai-agent",
+"tpl": null,
+"tplTitle": null
+},
+"quality-gate": {
+"def": "index.html#def-quality-gate",
+"tpl": null,
+"tplTitle": null
+},
+"ontology": {
+"def": "index.html#def-ontology",
+"tpl": null,
+"tplTitle": null
+},
+"card": {
+"def": "index.html#def-card",
+"tpl": null,
+"tplTitle": null
+},
+"meta-card": {
+"def": "index.html#def-meta-card",
+"tpl": null,
+"tplTitle": null
+},
+"lifecycle-modes": {
+"def": "index.html#def-lifecycle-modes",
+"tpl": null,
+"tplTitle": null
+},
+"mission": {
+"def": "index.html#def-mission",
+"tpl": "template-library.html#h12",
+"tplTitle": "התבנית של משימה: 4. חלק א': תבנית כרטיס המשימה (Mission Card Template) – שכבה 1"
+},
+"mission-card": {
+"def": "index.html#def-mission-card",
+"tpl": "template-library.html#h12",
+"tplTitle": "התבנית של כרטיס משימה: 4. חלק א': תבנית כרטיס המשימה (Mission Card Template) – שכבה 1"
+},
+"objective": {
+"def": "index.html#def-objective",
+"tpl": null,
+"tplTitle": null
+},
+"critical-task": {
+"def": "index.html#def-critical-task",
+"tpl": "template-library.html#h13",
+"tplTitle": "התבנית של מטלה קריטית: 5. חלק ב': תבנית עץ המשימה (Mission Tree) – משכבה 1 לגשר שכבה 2"
+},
+"capability": {
+"def": "index.html#def-capability",
+"tpl": "template-library.html#h13",
+"tplTitle": "התבנית של יכולת משימתית: 5. חלק ב': תבנית עץ המשימה (Mission Tree) – משכבה 1 לגשר שכבה 2"
+},
+"required-readiness": {
+"def": "index.html#def-required-readiness",
+"tpl": null,
+"tplTitle": null
+},
+"req-tree": {
+"def": "index.html#def-req-tree",
+"tpl": "mission-card.html#h9",
+"tplTitle": "התבנית של עץ דרישות: עץ הדרישות: ארבע רמות ושבעה שדות"
+},
+"requirement": {
+"def": "index.html#def-requirement",
+"tpl": "mission-card.html#h10",
+"tplTitle": "התבנית של דרישה: שבעת השדות של כל דרישה"
+},
+"req-types": {
+"def": "index.html#def-req-types",
+"tpl": null,
+"tplTitle": null
+},
+"threshold": {
+"def": "index.html#def-threshold",
+"tpl": null,
+"tplTitle": null
+},
+"mission-condition": {
+"def": "index.html#def-mission-condition",
+"tpl": null,
+"tplTitle": null
+},
+"template": {
+"def": "index.html#def-template",
+"tpl": null,
+"tplTitle": null
+},
+"instance": {
+"def": "index.html#def-instance",
+"tpl": null,
+"tplTitle": null
+},
+"ref-scenario": {
+"def": "index.html#def-ref-scenario",
+"tpl": null,
+"tplTitle": null
+},
+"reality-model": {
+"def": "index.html#def-reality-model",
+"tpl": null,
+"tplTitle": null
+},
+"entity-resolution": {
+"def": "index.html#def-entity-resolution",
+"tpl": null,
+"tplTitle": null
+},
+"source-silence": {
+"def": "index.html#def-source-silence",
+"tpl": null,
+"tplTitle": null
+},
+"claim": {
+"def": "index.html#def-claim",
+"tpl": null,
+"tplTitle": null
+},
+"state-claim": {
+"def": "index.html#def-state-claim",
+"tpl": null,
+"tplTitle": null
+},
+"eiu": {
+"def": "index.html#def-eiu",
+"tpl": null,
+"tplTitle": null
+},
+"uncertainty": {
+"def": "index.html#def-uncertainty",
+"tpl": null,
+"tplTitle": null
+},
+"bitemporal": {
+"def": "index.html#def-bitemporal",
+"tpl": null,
+"tplTitle": null
+},
+"evidence": {
+"def": "index.html#def-evidence",
+"tpl": "evidence-card.html#h4",
+"tplTitle": "התבנית של ראייה: התבניות שמהן הכרטיס נגזר"
+},
+"evidence-card": {
+"def": "index.html#def-evidence-card",
+"tpl": "evidence-card.html#h4",
+"tplTitle": "התבנית של כרטיס ראייה: התבניות שמהן הכרטיס נגזר"
+},
+"source-hierarchy": {
+"def": "index.html#def-source-hierarchy",
+"tpl": null,
+"tplTitle": null
+},
+"evidence-quality": {
+"def": "index.html#def-evidence-quality",
+"tpl": null,
+"tplTitle": null
+},
+"contradiction": {
+"def": "index.html#def-contradiction",
+"tpl": null,
+"tplTitle": null
+},
+"weakest-link": {
+"def": "index.html#def-weakest-link",
+"tpl": null,
+"tplTitle": null
+},
+"substantiation": {
+"def": "index.html#def-substantiation",
+"tpl": null,
+"tplTitle": null
+},
+"confidence": {
+"def": "index.html#def-confidence",
+"tpl": null,
+"tplTitle": null
+},
+"declared-readiness": {
+"def": "index.html#def-declared-readiness",
+"tpl": null,
+"tplTitle": null
+},
+"proven-readiness": {
+"def": "index.html#def-proven-readiness",
+"tpl": null,
+"tplTitle": null
+},
+"verified-readiness": {
+"def": "index.html#def-verified-readiness",
+"tpl": null,
+"tplTitle": null
+},
+"traceability": {
+"def": "index.html#def-traceability",
+"tpl": null,
+"tplTitle": null
+},
+"risk": {
+"def": "index.html#def-risk",
+"tpl": null,
+"tplTitle": null
+},
+"assessment": {
+"def": "index.html#def-assessment",
+"tpl": null,
+"tplTitle": null
+},
+"readiness-model": {
+"def": "index.html#def-readiness-model",
+"tpl": null,
+"tplTitle": null
+},
+"readiness-score": {
+"def": "index.html#def-readiness-score",
+"tpl": null,
+"tplTitle": null
+},
+"readiness-gap": {
+"def": "index.html#def-readiness-gap",
+"tpl": null,
+"tplTitle": null
+},
+"evidence-gap": {
+"def": "index.html#def-evidence-gap",
+"tpl": null,
+"tplTitle": null
+},
+"gap-map": {
+"def": "index.html#def-gap-map",
+"tpl": null,
+"tplTitle": null
+},
+"weak-signal": {
+"def": "index.html#def-weak-signal",
+"tpl": null,
+"tplTitle": null
+},
+"early-warning": {
+"def": "index.html#def-early-warning",
+"tpl": null,
+"tplTitle": null
+},
+"slow-drift": {
+"def": "index.html#def-slow-drift",
+"tpl": null,
+"tplTitle": null
+},
+"failure-chain": {
+"def": "index.html#def-failure-chain",
+"tpl": null,
+"tplTitle": null
+},
+"barrier": {
+"def": "index.html#def-barrier",
+"tpl": null,
+"tplTitle": null
+},
+"failure": {
+"def": "index.html#def-failure",
+"tpl": null,
+"tplTitle": null
+},
+"ripple": {
+"def": "index.html#def-ripple",
+"tpl": null,
+"tplTitle": null
+},
+"dependency": {
+"def": "index.html#def-dependency",
+"tpl": null,
+"tplTitle": null
+},
+"spof": {
+"def": "index.html#def-spof",
+"tpl": null,
+"tplTitle": null
+},
+"breaking-point": {
+"def": "index.html#def-breaking-point",
+"tpl": null,
+"tplTitle": null
+},
+"soft-factors": {
+"def": "index.html#def-soft-factors",
+"tpl": null,
+"tplTitle": null
+},
+"competing-explanations": {
+"def": "index.html#def-competing-explanations",
+"tpl": null,
+"tplTitle": null
+},
+"org-silence": {
+"def": "index.html#def-org-silence",
+"tpl": null,
+"tplTitle": null
+},
+"psych-safety": {
+"def": "index.html#def-psych-safety",
+"tpl": null,
+"tplTitle": null
+},
+"info-type": {
+"def": "index.html#def-info-type",
+"tpl": null,
+"tplTitle": null
+},
+"inference": {
+"def": "index.html#def-inference",
+"tpl": null,
+"tplTitle": null
+},
+"unknown": {
+"def": "index.html#def-unknown",
+"tpl": null,
+"tplTitle": null
+},
+"assumption": {
+"def": "index.html#def-assumption",
+"tpl": null,
+"tplTitle": null
+},
+"hypothesis": {
+"def": "index.html#def-hypothesis",
+"tpl": "hypothesis-card.html#h5",
+"tplTitle": "התבנית של השערה: סוגי השערות והתבניות שמהן הן נגזרות"
+},
+"hypothesis-card": {
+"def": "index.html#def-hypothesis-card",
+"tpl": "hypothesis-card.html#h5",
+"tplTitle": "התבנית של כרטיס השערה: סוגי השערות והתבניות שמהן הן נגזרות"
+},
+"scenario": {
+"def": "index.html#def-scenario",
+"tpl": null,
+"tplTitle": null
+},
+"challenge": {
+"def": "index.html#def-challenge",
+"tpl": null,
+"tplTitle": null
+},
+"source-grounding": {
+"def": "index.html#def-source-grounding",
+"tpl": null,
+"tplTitle": null
+},
+"mandatory-dissent": {
+"def": "index.html#def-mandatory-dissent",
+"tpl": null,
+"tplTitle": null
+},
+"recommendation": {
+"def": "index.html#def-recommendation",
+"tpl": "recommendation-card.html#h4",
+"tplTitle": "התבנית של המלצה: התבניות שמהן הכרטיס נגזר"
+},
+"recommendation-card": {
+"def": "index.html#def-recommendation-card",
+"tpl": "recommendation-card.html#h4",
+"tplTitle": "התבנית של כרטיס המלצה: התבניות שמהן הכרטיס נגזר"
+},
+"evidence-request": {
+"def": "index.html#def-evidence-request",
+"tpl": null,
+"tplTitle": null
+},
+"intervention": {
+"def": "index.html#def-intervention",
+"tpl": null,
+"tplTitle": null
+},
+"leverage-point": {
+"def": "index.html#def-leverage-point",
+"tpl": null,
+"tplTitle": null
+},
+"residual-risk": {
+"def": "index.html#def-residual-risk",
+"tpl": null,
+"tplTitle": null
+},
+"decision": {
+"def": "index.html#def-decision",
+"tpl": null,
+"tplTitle": null
+},
+"explainability": {
+"def": "index.html#def-explainability",
+"tpl": null,
+"tplTitle": null
+},
+"closure-test": {
+"def": "index.html#def-closure-test",
+"tpl": null,
+"tplTitle": null
+},
+"verification-authority": {
+"def": "index.html#def-verification-authority",
+"tpl": null,
+"tplTitle": null
+},
+"corrective-action": {
+"def": "index.html#def-corrective-action",
+"tpl": null,
+"tplTitle": null
+},
+"learning-loops": {
+"def": "index.html#def-learning-loops",
+"tpl": null,
+"tplTitle": null
+},
+"lesson": {
+"def": "index.html#def-lesson",
+"tpl": null,
+"tplTitle": null
+},
+"decaying": {
+"def": "index.html#def-decaying",
+"tpl": null,
+"tplTitle": null
+},
+"updated-readiness": {
+"def": "index.html#def-updated-readiness",
+"tpl": null,
+"tplTitle": null
+},
+"principles": {
+"def": "index.html#def-principles",
+"tpl": null,
+"tplTitle": null
+},
+"iron-rules": {
+"def": "index.html#def-iron-rules",
+"tpl": null,
+"tplTitle": null
+},
+"req-fields": {
+"def": "mission-card.html#def-req-fields",
+"tpl": null,
+"tplTitle": null
+},
+"versioning": {
+"def": "mission-card.html#def-versioning",
+"tpl": null,
+"tplTitle": null
+},
+"pre-mortem": {
+"def": "pre-mortem.html#def-pre-mortem",
+"tpl": null,
+"tplTitle": null
+},
+"question-card": {
+"def": "question-card.html#def-question-card",
+"tpl": "question-card.html#h4",
+"tplTitle": "התבנית של כרטיס שאלה: התבניות שמהן הכרטיס נגזר"
+},
+"scenario-engine": {
+"def": "scenario-engine.html#def-scenario-engine",
+"tpl": null,
+"tplTitle": null
+},
+"simulation-engine": {
+"def": "simulation-engine.html#def-simulation-engine",
+"tpl": null,
+"tplTitle": null
+},
+"template-library": {
+"def": "template-library.html#def-template-library",
+"tpl": null,
+"tplTitle": null
+},
+"layer1-mechanisms": {
+"def": "template-library.html#def-layer1-mechanisms",
+"tpl": null,
+"tplTitle": null
+},
+"graph-schema": {
+"def": "template-library.html#def-graph-schema",
+"tpl": null,
+"tplTitle": null
+},
+"integrity-rules": {
+"def": "template-library.html#def-integrity-rules",
+"tpl": null,
+"tplTitle": null
+},
+"e2e-example": {
+"def": "template-library.html#def-e2e-example",
+"tpl": null,
+"tplTitle": null
+}
+}

@@ -12,6 +12,33 @@ SITE = 'https://giladkeinan.github.io/mrfps-site/'
 base = open(os.path.join(ROOT, 'src', 'index.base.html'), encoding='utf-8').read()
 raw = open(os.path.join(ROOT, 'src', 'mrfps-site-data.js'), encoding='utf-8').read()
 reg = json.loads(raw[raw.find('=') + 1:].rstrip().rstrip(';'))
+# Extended definition box (and template button) of each concept on mrfps-site
+DEFS = json.load(open(os.path.join(ROOT, 'src', 'mrfps-site-defs.json'), encoding='utf-8'))
+# Entity types of the ontology app (label -> Hebrew name)
+raw = open(os.path.join(ROOT, 'src', 'ontology-entities.js'), encoding='utf-8').read()
+ETYPES = {k: [v['he'], len(v.get('fields', {}))] for k, v in json.loads(raw[raw.find('=') + 1:].rstrip().rstrip(';'))['types'].items()}
+# The entity page of the tools map lists the entity's fields and who reads or writes it
+ONTO = 'https://giladkeinan.github.io/MRFPS-Tools-Map/'
+# Concept on mrfps-site -> the entity type that stores it in the knowledge graph
+ENTITY = {
+    'mission': 'Mission', 'mission-card': 'Mission', 'objective': 'MissionObjective', 'critical-task': 'CriticalTask',
+    'capability': 'Capability', 'mission-condition': 'MissionCondition', 'template': 'MissionTemplate',
+    'template-library': 'MissionTemplate', 'requirement': 'ReadinessRequirement',
+    'required-readiness': 'ReadinessRequirement', 'req-fields': 'ReadinessRequirement',
+    'ref-scenario': 'ReferenceScenario', 'state-record': 'StateRecord', 'claim': 'Claim', 'state-claim': 'Claim',
+    'evidence': 'Evidence', 'evidence-card': 'Evidence', 'finding': 'Finding', 'assessment': 'ReadinessAssessment',
+    'readiness-gap': 'Gap', 'evidence-gap': 'Gap', 'weak-signal': 'WeakSignal', 'early-warning': 'EarlyWarning',
+    'risk': 'Risk', 'residual-risk': 'Risk', 'failure-chain': 'FailureChain', 'assumption': 'Assumption',
+    'breaking-point': 'BreakingPoint', 'scenario': 'SimulationScenario', 'challenge': 'ChallengeRecord',
+    'critical-challenger': 'ChallengeRecord', 'recommendation': 'Recommendation',
+    'recommendation-card': 'Recommendation', 'decision': 'Decision', 'corrective-action': 'CorrectiveAction',
+    'closure-test': 'CorrectiveAction', 'evidence-request': 'EvidenceRequest', 'verification': 'Verification',
+    'lesson': 'Lesson', 'req-tree': 'ReadinessRequirement', 'contradiction': 'Finding', 'quality-gate': 'Finding',
+    'declared-readiness': 'ReadinessAssessment', 'verified-readiness': 'ReadinessAssessment',
+    'proven-readiness': 'ReadinessAssessment', 'failure': 'FailureChain', 'threshold': 'ReadinessRequirement', 'source-hierarchy': 'Source', 'source-silence': 'Source',
+}
+for lab in ENTITY.values():
+    assert lab in ETYPES, lab
 
 # Bare, very common words are not linked (they appear in almost every row).
 # Compound terms that contain them still are, e.g. "כרטיס משימה", "פער מוכנות".
@@ -90,7 +117,8 @@ for name, al in ROLES:
     hid, t, first = find_head(name)
     first = re.sub(r'^הגדרה:\s*', '', first)
     key = 'r-' + hid
-    entries[key] = {'n': t, 'k': 'בעל תפקיד', 's': clip(first), 'u': '#' + hid, 'x': 0}
+    entries[key] = {'n': t, 'k': 'בעל תפקיד', 's': clip(first), 'u': '#' + hid, 'x': 0,
+                    'e': [ONTO + '#/entity/Role', 'Role'] + ETYPES['Role']}
     aliases += [(a, key) for a in al]
 
 for name, al in SPECS:
@@ -112,6 +140,14 @@ for n in range(1, 10):
 for cid, c in reg['c'].items():
     key = 'c-' + cid
     entries[key] = {'n': c['n'], 'k': c['k'], 's': c.get('s', ''), 'u': SITE + c['u'], 'x': 1}
+    d = DEFS.get(cid)
+    if d:
+        entries[key]['d'] = SITE + d['def']
+        if d.get('tpl'):
+            entries[key]['t'] = [SITE + d['tpl'], d['tplTitle']]
+    if cid in ENTITY:
+        lab = ENTITY[cid]
+        entries[key]['e'] = [ONTO + '#/entity/' + lab, lab] + ETYPES[lab]
     for a in reg['terms'].get(cid, []):
         if a in SKIP or len(a) < 3:
             continue
@@ -230,7 +266,12 @@ a.term{color:inherit;text-decoration:none;border-bottom:1.5px dotted var(--accen
 a.term:hover,a.term:focus{background:#e8effa;border-bottom-style:solid}
 a.term.ext{border-bottom-color:#0f7b6c}
 #tip{position:fixed;z-index:30;max-width:380px;background:#16233b;color:#fff;font-size:13.5px;line-height:1.5;
-  padding:10px 12px;border-radius:8px;box-shadow:0 8px 24px rgba(0,0,0,.25);pointer-events:none}
+  padding:10px 12px;border-radius:8px;box-shadow:0 8px 24px rgba(0,0,0,.25)}
+#tip .btns{display:flex;flex-wrap:wrap;gap:6px;margin-top:8px}
+#tip .btns a{display:inline-block;padding:3px 10px;border:1px solid #8fb3e8;border-radius:999px;color:#fff;font-size:12.5px;font-weight:600;text-decoration:none;line-height:1.5;background:rgba(255,255,255,.06)}
+#tip .btns a:hover,#tip .btns a:focus-visible{background:#fff;color:#16233b}
+#tip .btns a.ent{border-color:#7fd1c3}
+
 #tip b{display:block;font-size:14.5px;margin-bottom:3px}
 #tip small{display:block;color:#b9c4d8;margin-top:5px}
 .kind{display:inline-block;font-size:11.5px;font-weight:700;color:#fff;border-radius:10px;padding:1px 8px;
@@ -240,12 +281,13 @@ a.term.ext{border-bottom-color:#0f7b6c}
 '''
 LEGEND = ('<p class="legend">מושגים מסומנים בקו מנוקד. ריחוף מציג את ההגדרה, ולחיצה מובילה אליה: '
           '<a class="term" href="#">בכחול</a> לפרק או לבעל התפקיד במסמך הזה, '
-          '<a class="term ext" href="#">בירוק</a> להגדרה ב<a href="' + SITE + 'concepts.html">מפתח המושגים של MRFPS</a>.</p>')
+          '<a class="term ext" href="#">בירוק</a> להגדרה ב<a href="' + SITE + 'concepts.html">מפתח המושגים של MRFPS</a>. '
+          'בחלון ההסבר יש גם כפתורים: "הגדרה מורחבת" ו"מבנה/שדות ישות המידע" במפת הכלים. במסך מגע, נגיעה ראשונה פותחת את ההסבר.</p>')
 
 page = page.replace('</style>', CSS + '</style>', 1)
 page = page.replace('<a class="dl"', LEGEND + '\n<a class="dl"', 1)
-page = page.replace('</body>', '<div id="tip" hidden></div>\n<script src="assets/terms.js"></script>\n'
-                    '<script src="assets/tips.js"></script>\n</body>', 1)
+page = page.replace('</body>', '<div id="tip" hidden></div>\n<script src="assets/terms.js?v=2"></script>\n'
+                    '<script src="assets/tips.js?v=2"></script>\n</body>', 1)
 
 data = {k: entries[k] for k in sorted(used_keys)}
 open(os.path.join(ROOT, 'assets', 'terms.js'), 'w', encoding='utf-8').write(
